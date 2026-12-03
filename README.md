@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#### 🇧🇩 Nagorik AI (নাগরিক AI)
 
-## Getting Started
+**Nagorik AI** is an AI-powered citizen service assistant designed to help Bangladeshi citizens easily understand government procedures, required documents, official fees, and application formats in simple **Bengali** and **Banglish**. 
 
-First, run the development server:
+🔗 **Live Demo:** [Add your Vercel Live Link here] 
 
-```bash
+#### ✨ Key Features
+
+* **Bilingual Support (Bangla & Banglish):** Understands natural queries in both Bengali script and Banglish, responding in clear, polite Bengali.
+* **Real-Time Official Verification:** Integrated with **Google Search Grounding** to verify the latest rules, fees, and updates directly from official .gov.bd portals.
+* **Step-by-Step Guidance:** Covers essential public services including **e-Passport**, **NID Correction**, **Online Police GD**, and **Birth Registration**.
+* **Instant Document Drafting:** Generates ready-to-use templates for General Diaries (GD) and official applications upon request.
+* **Resilient Architecture:** Built with automatic fallback handling and conversation memory for seamless follow-up questions.
+
+#### 🛠️ Tech Stack
+
+* **Framework:** Next.js 16 (App Router)
+* **Styling:** Tailwind CSS & Lucide Icons
+* **AI Engine:** Google Gemini API (@google/genai SDK - gemini-3.5-flash-lite) with Google Search Grounding
+* **Markdown Rendering:** react-markdown & remark-gfm
+* **Deployment:** Vercel
+
+#### 🚀 Getting Started (Local Setup)
+
+1. **Clone the repository:** 
+
+bash
+
+git clone https://github.com/your-username/nagorik-ai.git
+cd nagorik-ai
+
+Use code with caution.
+
+Copy code text to clipboard.
+2. **Install dependencies:** 
+
+bash
+
+npm install
+
+Use code with caution.
+
+Copy code text to clipboard.
+3. **Set up environment variables:**
+Create a .env.local file in the root directory and add your Google AI Studio API key: 
+
+env
+
+GEMINI_API_KEY=your_gemini_api_key_here
+
+Use code with caution.
+
+Copy code text to clipboard.
+4. **Run the development server:** 
+
+bash
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Use code with caution.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Copy code text to clipboard.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+#### ⚠️ Disclaimer
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Nagorik AI provides informational guidance based on publicly available government resources. Users are advised to verify critical fees and deadlines on official Bangladesh government portals (gov.bd) before submitting applications.

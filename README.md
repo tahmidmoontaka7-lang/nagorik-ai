@@ -2,7 +2,7 @@
 
 **Nagorik AI** is an AI-powered citizen service assistant designed to help Bangladeshi citizens easily understand government procedures, required documents, official fees, and application formats in simple **Bengali** and **Banglish**. 
 
-🔗 **Live Demo:** [Add your Vercel Live Link here] 
+🔗 **Live Demo:** : https://nagorik-ai-bice.vercel.app/ 
 
 #### ✨ Key Features
 
